@@ -1,0 +1,58 @@
+{
+  "name": "simple-subs",
+  "version": "0.1.0",
+  "description": "Lightweight subagent dispatch for Pi — single, parallel, async with peer messaging",
+  "author": "Cooper Anderson",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "subagents",
+    "agents",
+    "dispatch",
+    "parallel",
+    "async"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mcande21/simple-subs.git"
+  },
+  "homepage": "https://github.com/mcande21/simple-subs#readme",
+  "bugs": {
+    "url": "https://github.com/mcande21/simple-subs/issues"
+  },
+  "files": [
+    "src/**/*.ts",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": ["./src/extension.ts", "./src/child-runtime.ts"]
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "test:integration": "node --experimental-strip-types --test test/integration/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-agent-core": { "optional": true },
+    "@earendil-works/pi-ai": { "optional": true },
+    "@earendil-works/pi-coding-agent": { "optional": true },
+    "@earendil-works/pi-tui": { "optional": true }
+  },
+  "dependencies": {
+    "typebox": "^1.1.24"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-agent-core": "^0.74.0",
+    "@earendil-works/pi-ai": "^0.74.0",
+    "@earendil-works/pi-coding-agent": "^0.74.0",
+    "@earendil-works/pi-tui": "^0.74.0"
+  }
+}
